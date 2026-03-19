@@ -1,0 +1,6 @@
+{
+  "title": "UPRO 200-SMA Backtest",
+  "summary": "Backtests a strategy that holds UPRO (3x S&P 500 ETF) only when the index is above its 200-day SMA, comparing risk-adjusted returns against buy & hold.",
+  "tags": ["trading", "backtesting", "finance", "python", "pandas"],
+  "demo": null
+}
